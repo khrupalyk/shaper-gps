@@ -17,6 +17,18 @@ valid contours for 20/20 descriptions, recognizable subjects for 13/20, and all
 requested attributes for 7/20. Valid geometry does not establish semantic accuracy.
 See the [current comparison and limitations](evaluation/service/README.md).
 
+## UI example
+
+![shaper-gps map UI with figure generation, placement controls, and a sourced star outline over central London](evaluation/map/map-desktop.png)
+
+Describe a figure or import its coordinates, choose a location, then drag, resize,
+and rotate the outline. Select **Walking** or **Bicycle** to fit it to streets,
+compare the intended figure with the route, and export **GPX** or **GeoJSON**.
+
+The screenshot shows a sourced star placed in London. See a
+[completed walking-route example in Barcelona](evaluation/map/live-walking.png)
+and its [recorded route measurements](evaluation/map/LIVE-REPORT.md).
+
 ## Service architecture
 
 ```mermaid
