@@ -1,0 +1,19 @@
+{
+  "8002/health": {
+    "status": "ok"
+  },
+  "8002/config": {
+    "routing_ready": false,
+    "provider": "openrouteservice",
+    "tile_url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "tile_attribution": "\u00a9 <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors",
+    "default_center": [
+      -0.1276,
+      51.5072
+    ],
+    "default_size_m": 2000
+  },
+  "8000/health": {
+    "status": "ok"
+  }
+}

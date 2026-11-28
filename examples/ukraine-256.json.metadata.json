@@ -1,0 +1,25 @@
+{
+  "method": "sourced_vector_retrieval",
+  "asset_id": "country:UKR",
+  "asset_name": "Ukraine",
+  "source": {
+    "author": "Natural Earth",
+    "license": "Public domain",
+    "license_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_0_countries_ukr.geojson",
+    "revision": "ca96624a56bd078437bca8184e78163e5039ad19",
+    "sha256": "28a1a17d7327cad576083d5122b867843f957468b1bb11168ded23fd5aea342e"
+  },
+  "adaptation": {
+    "largest_landmass_only": true,
+    "interior_details_removed": true,
+    "worldview": "Ukraine",
+    "projection": "+proj=eqc +lat_ts=48.374999 +lon_0=31.1461915 +datum=WGS84 +units=m"
+  },
+  "interpreted_subject": "Ukraine",
+  "requested_description": "Ukraine",
+  "attributes_verified": false,
+  "catalog_sha256": "9b89327638433e0b3a3a4015bedf158a4c73cb96163d89904879cf93f61406ff",
+  "selector_version": "grounded-selection-v5",
+  "notice": "The LLM names the subject; catalogue search selects cited geometry. Requested attributes are not guaranteed."
+}

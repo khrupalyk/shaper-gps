@@ -1,0 +1,7 @@
+{
+  "url": "https://raw.githubusercontent.com/nltk/nltk_data/96f9b3252457a2b97e52aec64c3dfceeb5c312d5/packages/corpora/wordnet.zip",
+  "revision": "96f9b3252457a2b97e52aec64c3dfceeb5c312d5",
+  "sha256": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+  "size": 10775600,
+  "license": "Princeton WordNet license; see corpora/wordnet/LICENSE"
+}

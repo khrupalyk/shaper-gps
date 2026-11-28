@@ -1,0 +1,14 @@
+{
+  "prompt": "a boot with a high heel",
+  "points": 16384,
+  "milliseconds": [
+    91.09387500211596,
+    82.57191604934633,
+    89.12691590376198,
+    84.43324989639223,
+    88.6570829898119
+  ],
+  "median_ms": 88.6570829898119,
+  "all_contour_hits": true,
+  "new_image_attempts": 0
+}

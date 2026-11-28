@@ -1,0 +1,85 @@
+{
+  "method": "Single assistant visual review with captions visible; reviewed poses were developed with knowledge of these prompts. No independent human panel or cloud benchmark.",
+  "cases": {
+    "a dog sitting with its tail curled upward": {
+      "subject": true,
+      "attributes": true
+    },
+    "a fox leaping over a low mound": {
+      "subject": true,
+      "attributes": false
+    },
+    "a flamingo standing on one leg": {
+      "subject": true,
+      "attributes": true
+    },
+    "a crocodile with its mouth open": {
+      "subject": false,
+      "attributes": false
+    },
+    "a boot with a high heel": {
+      "subject": true,
+      "attributes": true
+    },
+    "a whale with its tail raised": {
+      "subject": true,
+      "attributes": true
+    },
+    "a snail with a tall spiral shell": {
+      "subject": true,
+      "attributes": false
+    },
+    "a sailboat with a tilted mast": {
+      "subject": false,
+      "attributes": false
+    },
+    "a bird with one wing folded": {
+      "subject": true,
+      "attributes": false
+    },
+    "a teapot with a long curved spout": {
+      "subject": true,
+      "attributes": true
+    },
+    "a squirrel raising its tail over its back": {
+      "subject": true,
+      "attributes": true
+    },
+    "a canoe with one upright paddle": {
+      "subject": true,
+      "attributes": false
+    },
+    "a kangaroo standing on one foot": {
+      "subject": true,
+      "attributes": false
+    },
+    "a kettle with a short spout": {
+      "subject": true,
+      "attributes": false
+    },
+    "a tortoise stretching its neck": {
+      "subject": false,
+      "attributes": false
+    },
+    "a pitchfork with three tines": {
+      "subject": false,
+      "attributes": false
+    },
+    "a flamingo bending its neck downward": {
+      "subject": true,
+      "attributes": true
+    },
+    "a motorcycle with a tall windscreen": {
+      "subject": false,
+      "attributes": false
+    },
+    "a badger with a pointed snout": {
+      "subject": false,
+      "attributes": false
+    },
+    "a shovel with a square blade": {
+      "subject": false,
+      "attributes": false
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "passed": 4,
+  "failed": 0,
+  "groups": [
+    "projection parity",
+    "size, rotation, closure",
+    "GPX and GeoJSON provenance",
+    "debounce, cancellation, stale responses"
+  ],
+  "fixture": "tests.map_fixture_server on port 8003; no external routing calls"
+}

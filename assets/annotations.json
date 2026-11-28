@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "purpose": "Reviewed catalogue semantics. These annotations select existing sourced artwork; they do not generate or modify geometry.",
+  "entries": {
+    "emoji:1f9cd": {
+      "aliases": ["human body", "full human body", "full body", "body", "human", "person"],
+      "features": ["head", "torso", "arms", "hands", "legs", "feet", "full body"],
+      "review": "Full standing human figure. Two feet and hand ends are visible; arms rest alongside torso, not spread."
+    },
+    "icon:badges/body": {
+      "features": ["head", "torso", "bust"],
+      "review": "Avatar bust only. No hands or legs. Do not select for full-body or limb requests."
+    }
+  }
+}

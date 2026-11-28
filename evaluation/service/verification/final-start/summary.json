@@ -1,0 +1,7 @@
+{
+  "control_requests": 20,
+  "recorded_shapes_matched": 1,
+  "uncached_image_requests": 0,
+  "cached_resampling_points": 16384,
+  "new_image_attempts_during_resampling": 0
+}

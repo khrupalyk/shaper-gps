@@ -1,0 +1,69 @@
+{
+  "model_files": [
+    {
+      "role": "Qwen interpreter",
+      "path": "models/Qwen3-0.6B-Q8_0.gguf",
+      "bytes": 639446688,
+      "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031"
+    },
+    {
+      "role": "image generator",
+      "path": "models/dreamshaper-source/DreamShaper8_LCM.safetensors",
+      "bytes": 2133804992,
+      "sha256": "a4f3e1526c5dc4fcbe342f5c410d83ae202c7a415fcefcbb92e0f93fcd0a87c3"
+    },
+    {
+      "role": "image decoder",
+      "path": "models/dreamshaper-fp8-v2/autoencoder.safetensors",
+      "bytes": 4903102,
+      "sha256": "e6ff7fc2816ce6fe695306c052286060381992704d865fc0f0cd1c9355724be3"
+    },
+    {
+      "role": "CLIP token counter",
+      "path": "models/sd-turbo-native-tokenizer/tokenizer.json",
+      "bytes": 1681683,
+      "sha256": "7f689a892b63601b1162a235c5c002202783c997af79d9580345f15c4d581aaa"
+    },
+    {
+      "role": "foreground model",
+      "path": "models/foreground/u2netp.onnx",
+      "bytes": 4574861,
+      "sha256": "309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8"
+    }
+  ],
+  "total_bytes": 2784411326,
+  "interpreter": {
+    "repo": "Qwen/Qwen3-0.6B-GGUF",
+    "revision": "23749fefcc72300e3a2ad315e1317431b06b590a",
+    "filename": "Qwen3-0.6B-Q8_0.gguf",
+    "size": 639446688,
+    "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+    "license": "Apache-2.0",
+    "alias": "shaper-qwen3"
+  },
+  "image_profile": {
+    "name": "dreamshaper8-lcm-studio-cutout-v2",
+    "repository": "Lykon/dreamshaper-8-lcm",
+    "revision": "4645d8bc6a8e6b106d21606d63e8460cdad4f1a6",
+    "path": "models/dreamshaper-source/DreamShaper8_LCM.safetensors",
+    "sha256": "a4f3e1526c5dc4fcbe342f5c410d83ae202c7a415fcefcbb92e0f93fcd0a87c3",
+    "decoder": "models/dreamshaper-fp8-v2/autoencoder.safetensors",
+    "decoder_sha256": "e6ff7fc2816ce6fe695306c052286060381992704d865fc0f0cd1c9355724be3",
+    "size": 512,
+    "sampler": "LCM",
+    "scheduler": "lcm",
+    "cfg": 1,
+    "prompt": "{text}. Full body side view, studio photograph, single subject isolated on seamless white background, ample white margins.",
+    "negative": "",
+    "segment_foreground": true
+  },
+  "mask_input_pixels": [
+    256,
+    256
+  ],
+  "foreground_release": "https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2netp.onnx",
+  "decoder_source": "IDKiro/sdxs-512-dreamshaper@76f720262bb051da75666b22c902a78c8e16c763",
+  "llama_cpp_revision": "69ee2ecc0150ba7d1204a7f7393dfd651569db8c",
+  "sd_cpp_revision": "f5df5f8b84f139f1e80496902da90798a0d92896",
+  "version": 1
+}

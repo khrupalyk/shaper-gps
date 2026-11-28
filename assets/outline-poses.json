@@ -1,0 +1,32 @@
+{
+  "additional_outlines": ["seated-dog.json"],
+  "features": {
+    "sitting": ["seated", "sitting down"],
+    "standing": ["upright"],
+    "curled tail": ["curly tail", "tail curled", "tail curling"],
+    "upward-curled tail": ["upward curled tail", "tail curled upward", "tail curled upwards", "tail curls upward", "tail curling upward", "tail curled up", "curled up tail", "upturned curled tail"],
+    "raised tail": ["tail raised", "tail held high", "tail up", "tail lifted", "upturned tail"],
+    "tail over back": ["tail over its back", "raising its tail over its back", "tail curved over its back"],
+    "standing on one leg": ["standing on one foot", "on one leg", "one leg raised", "one leg lifted"],
+    "neck bent down": ["downward bending neck", "head and neck bent down", "bending its neck downward", "neck bent downward"],
+    "one hump": ["one humped", "single hump"],
+    "two humps": ["two humped", "double hump"],
+    "spread wings": ["wings spread", "outstretched wings", "wings outstretched"],
+    "open canopy": ["open", "opened"],
+    "closed canopy": ["closed", "folded"],
+    "hooked handle": ["curved handle", "hook handle"]
+  },
+  "variants": [
+    {"subjects":["dog"], "asset":"pose:seated-dog", "features":["sitting","curled tail","upward-curled tail"]},
+    {"subjects":["dog"], "asset":"emoji:1f415", "features":["standing","curled tail","upward-curled tail","raised tail"]},
+    {"subjects":["cat"], "asset":"emoji:1f408", "features":["standing","raised tail","upward-curled tail","curled tail"]},
+    {"subjects":["flamingo"], "asset":"emoji:1f9a9", "features":["standing on one leg","neck bent down"]},
+    {"subjects":["whale"], "asset":"emoji:1f40b", "features":["raised tail"]},
+    {"subjects":["squirrel"], "asset":"icon:delapouite/squirrel", "features":["sitting","raised tail","tail over back"]},
+    {"subjects":["camel"], "asset":"emoji:1f42a", "features":["one hump"]},
+    {"subjects":["camel"], "asset":"emoji:1f42b", "features":["two humps"]},
+    {"subjects":["bat"], "asset":"emoji:1f987", "features":["spread wings"]},
+    {"subjects":["umbrella"], "asset":"emoji:2602", "features":["open canopy","hooked handle"]},
+    {"subjects":["umbrella"], "asset":"emoji:1f302", "features":["closed canopy","hooked handle"]}
+  ]
+}

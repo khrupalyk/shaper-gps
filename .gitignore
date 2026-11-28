@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+build/
+dist/
+.runtime/
+models/**
+!models/**/
+!models/**/*.md
+.cache/
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+!.env.example

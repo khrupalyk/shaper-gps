@@ -1,0 +1,13 @@
+{
+  "version": "b12144",
+  "assets": {
+    "Darwin-arm64": {
+      "filename": "llama-b12144-bin-macos-arm64.tar.gz",
+      "sha256": "2045e1d2dd7f06beed9a9a7594db1bb1c42e5b92bffcb3bd503679c8d7b6c8a9"
+    },
+    "Linux-x86_64": {
+      "filename": "llama-b12144-bin-ubuntu-x64.tar.gz",
+      "sha256": "eb003cfeda7c9bf0163bc0c9da650c86bbc28e4f178a5f7d2685ea13536163de"
+    }
+  }
+}

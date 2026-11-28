@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Map browser checks</title>
+<style>body{font:15px/1.7 system-ui;padding:30px;background:#fafcf7;color:#264735}li{margin:8px 0}.fail{color:#a32f20}</style>
+<h1>Map browser checks</h1><p>Isolated deterministic tests. No routing API calls.</p><ol id="results"></ol><strong id="summary">Running…</strong>
+<script src="/static/geometry.js"></script><script src="/static/route-state.js"></script><script src="/static/exports.js"></script>
+<script>
+(async()=>{
+  let passed=0,failed=0;
+  const assert=(v,m)=>{if(!v)throw Error(m);};
+  async function check(name,fn){const li=document.createElement('li');try{await fn();li.textContent='PASS · '+name;passed++;}catch(e){li.textContent='FAIL · '+name+': '+e.message;li.className='fail';failed++;}document.getElementById('results').append(li);}
+  await check('Browser/backend AEQD projection fixtures at equator, high latitude, and dateline',async()=>{
+    const fixtures=await (await fetch('/projection-fixtures')).json();
+    for(const f of fixtures){const p=ShapeGeometry.unproject(...f.xy,f.center);assert(p.every((v,i)=>Math.abs(v-f.lonlat[i])<1e-9),'unprojection differs');const xy=ShapeGeometry.project(...p,f.center);assert(xy.every((v,i)=>Math.abs(v-f.xy[i])<1e-5),'projection differs');}
+  });
+  await check('Uniform size, clockwise rotation, input format and repeated closure',()=>{
+    const points=ShapeGeometry.validatePoints({points:[[-1,-1],[1,-1],[1,1],[-1,1],[-1,-1]]});
+    assert(points.length===4,'closing point retained');const local=ShapeGeometry.localPoints(points,2000,90);
+    assert(Math.abs(local[0][0]+1000)<1e-8&&Math.abs(local[0][1]-1000)<1e-8,'rotation or size wrong');
+    for(const bad of [[[true,1],[0,0],[1,0]],[[2,0],[0,0],[0,1]]]){let error=false;try{ShapeGeometry.validatePoints(bad);}catch(e){error=true;}assert(error,'invalid coordinates accepted');}
+  });
+  await check('GPX parses as XML, contains closure and escaped source credit; GeoJSON preserves provenance',()=>{
+    const r={ideal:{type:'LineString',coordinates:[[0,0],[1,0],[1,1],[0,0]]},route:{type:'LineString',coordinates:[[0,0],[1,0],[1,1],[0,0]]},mode:'bicycle',provenance:{source:'A & B <test>'},attribution:'OSM & ORS',fit:{}};
+    const xml=new DOMParser().parseFromString(ShapeExports.gpx(r),'application/xml');assert(!xml.querySelector('parsererror'),'invalid XML');assert(xml.getElementsByTagName('trkpt').length===4,'missing track points');assert(xml.getElementsByTagName('desc')[0].textContent.includes('A & B <test>'),'lost credit');assert(ShapeExports.geojson(r).features[1].properties.provenance.source===r.provenance.source,'lost GeoJSON credit');
+  });
+  await check('750 ms debounce, coalescing, aborts, stale successes and stale errors',async()=>{
+    const realTimeout=window.setTimeout,realClear=window.clearTimeout,realFetch=window.fetch;
+    let now=0,id=0,timers=new Map(),pending=[],values=[],errors=[];
+    window.setTimeout=(fn,ms)=>{timers.set(++id,{fn,at:now+ms});return id;};window.clearTimeout=i=>timers.delete(i);
+    window.fetch=(url,options)=>new Promise((resolve,reject)=>pending.push({resolve,reject,payload:JSON.parse(options.body),signal:options.signal}));
+    const tick=ms=>{now+=ms;for(const [i,t] of [...timers])if(t.at<=now){timers.delete(i);t.fn();}};
+    const flush=async()=>{for(let i=0;i<8;i++)await Promise.resolve();};
+    try{
+      const route=new RouteState(x=>values.push(x),x=>errors.push(x),()=>{});
+      route.schedule({id:1});tick(400);route.schedule({id:2});tick(749);assert(pending.length===0,'early request');tick(1);assert(pending.length===1&&pending[0].payload.id===2,'not coalesced');
+      route.schedule({id:3});assert(pending[0].signal.aborted,'not aborted');tick(750);
+      pending[1].resolve({ok:true,json:async()=>({id:3})});await flush();pending[0].resolve({ok:true,json:async()=>({id:2})});await flush();assert(values.length===1&&values[0].id===3,'stale success applied');
+      route.schedule({id:4});tick(750);route.schedule({id:5});tick(750);pending[2].reject(Error('stale failure'));await flush();assert(errors.length===0,'stale error applied');pending[3].resolve({ok:true,json:async()=>({id:5})});await flush();assert(values.at(-1).id===5,'new result missing');
+      route.schedule({id:6},false);tick(750);assert(pending.length===4,'keyless request started');
+    }finally{window.setTimeout=realTimeout;window.clearTimeout=realClear;window.fetch=realFetch;}
+  });
+  document.getElementById('summary').textContent=`${passed} passed · ${failed} failed`;
+})();
+</script></html>

@@ -1,0 +1,13 @@
+{
+  "wheel_sha256": "2da4209bf870b10cfbb00659b68e1346f269c2e5776f42cd172c31b855ea66c2",
+  "wheel_file_count": 47,
+  "extracted_wheel_imports": true,
+  "external_asset_root": true,
+  "catalogue_generation": true,
+  "bundled_map_and_leaflet": true,
+  "retired_modules_absent": true,
+  "compose_version": "2.36.2",
+  "compose_configuration_valid": true,
+  "linux_container_run": false,
+  "blocker": "Docker daemon unavailable"
+}

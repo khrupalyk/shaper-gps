@@ -1,0 +1,101 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.1456566155856649,
+            51.495957109101944
+          ],
+          [
+            -0.1095433844143372,
+            51.495957109101944
+          ],
+          [
+            -0.10953447227169022,
+            51.51844011736653
+          ],
+          [
+            -0.14566552772831187,
+            51.51844011736653
+          ],
+          [
+            -0.1456566155856649,
+            51.495957109101944
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "intended",
+        "provenance": {
+          "source": "Browser fixture, synthetic square",
+          "license": "CC0"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.1456566155856649,
+            51.495957109101944
+          ],
+          [
+            -0.1266610559960668,
+            51.49595834739534
+          ],
+          [
+            -0.1095433844143372,
+            51.495957109101944
+          ],
+          [
+            -0.10859975438484071,
+            51.50719832110331
+          ],
+          [
+            -0.10953447227169022,
+            51.51844011736653
+          ],
+          [
+            -0.12666059258873474,
+            51.518441356471214
+          ],
+          [
+            -0.14566552772831187,
+            51.51844011736653
+          ],
+          [
+            -0.14472189491624476,
+            51.50719860952047
+          ],
+          [
+            -0.1456566155856649,
+            51.495957109101944
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "route",
+        "mode": "bicycle",
+        "distance_m": 10006.755500528578,
+        "duration_s": 2223.723444561906,
+        "fit": {
+          "deviation_p95_m": 58.4,
+          "length_ratio": 1.0007,
+          "poor_fit": false,
+          "tolerance_m": 100
+        },
+        "attribution": "© openrouteservice.org by HeiGIT | Map data © OpenStreetMap contributors",
+        "provenance": {
+          "source": "Browser fixture, synthetic square",
+          "license": "CC0"
+        }
+      }
+    }
+  ]
+}

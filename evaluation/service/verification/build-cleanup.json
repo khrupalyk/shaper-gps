@@ -1,0 +1,198 @@
+{
+  "reason": "Remove temporary artifacts created by wheel verification",
+  "files": [
+    {
+      "path": "build/lib/map_ui/index.html",
+      "bytes": 5573
+    },
+    {
+      "path": "build/lib/map_ui/exports.js",
+      "bytes": 1196
+    },
+    {
+      "path": "build/lib/map_ui/__init__.py",
+      "bytes": 67
+    },
+    {
+      "path": "build/lib/map_ui/style.css",
+      "bytes": 7891
+    },
+    {
+      "path": "build/lib/map_ui/route-state.js",
+      "bytes": 1294
+    },
+    {
+      "path": "build/lib/map_ui/app.js",
+      "bytes": 11815
+    },
+    {
+      "path": "build/lib/map_ui/geometry.js",
+      "bytes": 2180
+    },
+    {
+      "path": "build/lib/route_planner/service.py",
+      "bytes": 6754
+    },
+    {
+      "path": "build/lib/route_planner/provider.py",
+      "bytes": 5402
+    },
+    {
+      "path": "build/lib/route_planner/__init__.py",
+      "bytes": 83
+    },
+    {
+      "path": "build/lib/route_planner/api.py",
+      "bytes": 7020
+    },
+    {
+      "path": "build/lib/route_planner/geometry.py",
+      "bytes": 4729
+    },
+    {
+      "path": "build/lib/shaper/interpreter_server.py",
+      "bytes": 1841
+    },
+    {
+      "path": "build/lib/shaper/service.py",
+      "bytes": 3617
+    },
+    {
+      "path": "build/lib/shaper/image_server.py",
+      "bytes": 8061
+    },
+    {
+      "path": "build/lib/shaper/config.py",
+      "bytes": 433
+    },
+    {
+      "path": "build/lib/shaper/poses.py",
+      "bytes": 3459
+    },
+    {
+      "path": "build/lib/shaper/hybrid.py",
+      "bytes": 17021
+    },
+    {
+      "path": "build/lib/shaper/__init__.py",
+      "bytes": 61
+    },
+    {
+      "path": "build/lib/shaper/native.py",
+      "bytes": 2670
+    },
+    {
+      "path": "build/lib/shaper/foreground.py",
+      "bytes": 1819
+    },
+    {
+      "path": "build/lib/shaper/hybrid_server.py",
+      "bytes": 1272
+    },
+    {
+      "path": "build/lib/shaper/api.py",
+      "bytes": 3076
+    },
+    {
+      "path": "build/lib/shaper/common.py",
+      "bytes": 487
+    },
+    {
+      "path": "build/lib/shaper/text.py",
+      "bytes": 1946
+    },
+    {
+      "path": "build/lib/shaper/geometry.py",
+      "bytes": 1538
+    },
+    {
+      "path": "build/lib/shaper/curves.py",
+      "bytes": 2294
+    },
+    {
+      "path": "build/lib/shaper/polygon_sampling.py",
+      "bytes": 2348
+    },
+    {
+      "path": "build/lib/shaper/raster_outline.py",
+      "bytes": 2177
+    },
+    {
+      "path": "build/lib/shaper/image.py",
+      "bytes": 6008
+    },
+    {
+      "path": "build/lib/shaper/__main__.py",
+      "bytes": 136
+    },
+    {
+      "path": "build/lib/shaper/catalogue.py",
+      "bytes": 1874
+    },
+    {
+      "path": "build/lib/map_ui/vendor/leaflet.js",
+      "bytes": 147552
+    },
+    {
+      "path": "build/lib/map_ui/vendor/leaflet.css",
+      "bytes": 14806
+    },
+    {
+      "path": "build/lib/map_ui/vendor/manifest.json",
+      "bytes": 867
+    },
+    {
+      "path": "build/lib/map_ui/vendor/LEAFLET-LICENSE",
+      "bytes": 1395
+    },
+    {
+      "path": "build/lib/map_ui/vendor/images/layers.png",
+      "bytes": 696
+    },
+    {
+      "path": "build/lib/map_ui/vendor/images/marker-icon.png",
+      "bytes": 1466
+    },
+    {
+      "path": "build/lib/map_ui/vendor/images/marker-icon-2x.png",
+      "bytes": 2464
+    },
+    {
+      "path": "build/lib/map_ui/vendor/images/marker-shadow.png",
+      "bytes": 618
+    },
+    {
+      "path": "build/lib/map_ui/vendor/images/layers-2x.png",
+      "bytes": 1259
+    },
+    {
+      "path": "build/lib/shaper/data/service.lock.json",
+      "bytes": 2593
+    },
+    {
+      "path": "shaper_llm.egg-info/PKG-INFO",
+      "bytes": 895
+    },
+    {
+      "path": "shaper_llm.egg-info/SOURCES.txt",
+      "bytes": 1330
+    },
+    {
+      "path": "shaper_llm.egg-info/entry_points.txt",
+      "bytes": 48
+    },
+    {
+      "path": "shaper_llm.egg-info/requires.txt",
+      "bytes": 314
+    },
+    {
+      "path": "shaper_llm.egg-info/top_level.txt",
+      "bytes": 28
+    },
+    {
+      "path": "shaper_llm.egg-info/dependency_links.txt",
+      "bytes": 1
+    }
+  ],
+  "total_bytes": 292474
+}

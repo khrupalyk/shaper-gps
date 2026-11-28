@@ -1,0 +1,9 @@
+**
+!requirements.lock
+!shaper/
+!shaper/**
+!route_planner/
+!route_planner/**
+!map_ui/
+!map_ui/**
+**/__pycache__

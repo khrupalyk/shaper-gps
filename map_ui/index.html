@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shaper · Figure routes</title>
+  <link rel="stylesheet" href="/static/vendor/leaflet.css"><link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/vendor/leaflet.js"></script><script defer src="/static/geometry.js"></script>
+  <script defer src="/static/route-state.js"></script><script defer src="/static/exports.js"></script><script defer src="/static/app.js"></script>
+</head>
+<body>
+<aside class="sidebar">
+  <header><a class="brand" href="/">shaper<span> / routes</span></a><span class="version">GPS ART LAB</span></header>
+  <h1>Take your shape<br>for a walk.</h1><p class="intro">Place a figure. Find the streets that follow it.</p>
+  <section><div class="section-title"><span>01</span><h2>Your figure</h2></div>
+    <div class="tabs" role="tablist" aria-label="Figure source"><button id="tab-generate" role="tab" aria-selected="true">Describe</button><button id="tab-import" role="tab" aria-selected="false">Coordinates</button></div>
+    <form id="generate-form"><label for="prompt">Object or description</label><div class="input-row"><input id="prompt" value="star" placeholder="e.g. elephant with a raised trunk" maxlength="500" required><button id="generate" class="square" title="Generate figure" aria-label="Generate figure">↗</button></div><small>Uses your local shape generator.</small></form>
+    <div id="import-panel" hidden><label for="coordinates">JSON coordinate array or figure export</label><textarea id="coordinates" rows="4" placeholder="[[0,1],[-1,-1],[1,-1]]" spellcheck="false"></textarea><div class="import-actions"><button id="import-json">Use coordinates</button><label class="file-button">Upload JSON<input id="file" type="file" accept="application/json,.json"></label></div></div>
+    <div class="figure-info"><span id="figure-label">Example star</span><span id="point-count">10 points</span></div><p id="source-credit" class="credit"></p>
+  </section>
+  <section><div class="section-title"><span>02</span><h2>Place & shape</h2></div>
+    <form id="search-form"><label for="location">Find a place</label><div class="input-row"><input id="location" placeholder="City, neighborhood, or address" minlength="2" maxlength="200" required><button id="search" class="square" title="Search location" aria-label="Search location">⌕</button></div></form><div id="search-results"></div>
+    <div class="label-row"><label for="size">Figure size</label><div class="unit-input"><input id="size" type="number" min="100" max="20000" step="50" value="2000"><span>m</span></div></div><input id="size-slider" type="range" aria-label="Figure size slider" min="100" max="20000" step="50" value="2000">
+    <div class="label-row"><label for="rotation">Rotation</label><output id="rotation-label">0°</output></div><input id="rotation" type="range" min="-180" max="180" step="1" value="0">
+    <p class="hint">Drag the figure to move it. Pull its corner to resize.<br>Click the map to place the center.</p>
+    <button id="center-view" class="text-button">Bring figure into view ↗</button>
+  </section>
+  <section><div class="section-title"><span>03</span><h2>Find your route</h2></div>
+    <div class="mode-control" role="group" aria-label="Travel mode"><button id="walking" class="selected" aria-pressed="true">↟ Walking</button><button id="bicycle" aria-pressed="false">◎ Bicycle</button></div>
+    <div class="label-row tolerance"><label for="tolerance">Snap to paths within</label><select id="tolerance"><option value="25">25 m</option><option value="50">50 m</option><option value="100" selected>100 m</option><option value="150">150 m</option><option value="250">250 m</option></select></div>
+    <div id="setup" class="setup" hidden>Enable street routing with a free <a href="https://openrouteservice.org/" target="_blank" rel="noopener">openrouteservice API key</a>. Set <code>ORS_API_KEY</code> on the map server, then restart it. You can place and resize figures now.</div>
+    <button id="retry" class="primary">Calculate route <span>↗</span></button>
+    <div id="status" role="status" aria-live="polite">Loading map…</div>
+  </section>
+  <footer>Map data © OpenStreetMap contributors.<br>Routes follow mapped paths and access restrictions.</footer>
+</aside>
+<main>
+  <div id="map" aria-label="Interactive figure placement map"></div>
+  <div class="map-top"><div class="location-pill"><span class="dot"></span><span id="center-label">London · example placement</span></div><div class="legend"><span class="ideal-key"></span>Figure<span class="route-key"></span>Street route</div></div>
+  <div id="route-card" class="route-card" hidden>
+    <div class="card-heading"><strong id="fit-label">Route ready</strong><span id="cache-label"></span></div>
+    <div class="metrics"><div><span id="distance">—</span><small>distance</small></div><div><span id="duration">—</span><small>estimated time</small></div><div><span id="deviation">—</span><small>95% deviation</small></div><div><span id="ratio">—</span><small>length ratio</small></div></div>
+    <p id="fit-note"></p><div class="export-row"><button id="export-gpx">Download GPX ↓</button><button id="export-geojson">GeoJSON ↓</button></div>
+  </div>
+  <div id="empty-card" class="empty-card"><span class="mini-route">⌁</span><div><strong>Your outline, on the streets.</strong><p>Choose a place and adjust the figure to begin.</p></div></div>
+  <div id="toast" role="alert" hidden></div>
+</main>
+</body></html>

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shaper-gps"
+version = "0.2.0"
+description = "Local text-to-outline generation and map routing for GPS art"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.115.12", "uvicorn==0.34.2", "httpx==0.28.1",
+    "shapely==2.1.2", "python-dotenv==1.1.1", "pillow==11.2.1",
+    "tokenizers==0.23.3", "opencv-python-headless==4.13.0.92",
+]
+
+[project.optional-dependencies]
+test = ["pytest==8.3.5", "pyproj==3.7.2"]
+catalog = ["pyproj==3.7.2", "svgpathtools==1.7.1", "resvg-py==0.5.0"]
+prepare = ["transformers==5.22.1", "torch==2.10.0", "safetensors==0.8.0"]
+
+[project.scripts]
+shaper = "shaper.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["shaper*", "route_planner*", "map_ui*"]
+
+[tool.setuptools.package-data]
+shaper = ["data/*.json"]
+map_ui = ["*.html", "*.js", "*.css", "vendor/*.js", "vendor/*.css", "vendor/*.json", "vendor/*LICENSE", "vendor/images/*.png"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

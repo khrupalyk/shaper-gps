@@ -1,0 +1,1245 @@
+{
+  "accepted": 3372,
+  "rejected": [
+    {
+      "name": "glowing star",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "sun behind small cloud",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "sun behind rain cloud",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "cloud with rain",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "cloud with snow",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "fallen leaf",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "leaf fluttering in wind",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "tomato",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "pineapple",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "fork and knife",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "bottle with popping cork",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "party popper",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "confetti ball",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "Japanese dolls",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "microphone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "headphone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "musical notes",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "skis",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "woman golfing: light skin tone",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "woman golfing: medium-light skin tone",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "woman golfing: medium skin tone",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "woman golfing: medium-dark skin tone",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "woman golfing: dark skin tone",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "woman golfing",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "field hockey",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "ice hockey",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "ping pong",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "camping",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "desert",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "badminton",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "paw prints",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "clapping hands: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "clapping hands: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "clapping hands: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "clapping hands: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "clapping hands: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "clapping hands",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "bikini",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "footprints",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man cook: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man mechanic: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man astronaut: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: light skin tone, medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: light skin tone, medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: light skin tone, medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: light skin tone, dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man cook: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man mechanic: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man astronaut: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: medium-light skin tone, light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: medium-light skin tone, medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: medium-light skin tone, medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: medium-light skin tone, dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man cook: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man mechanic: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man astronaut: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: medium skin tone, light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: medium skin tone, medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: medium skin tone, medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: medium skin tone, dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man cook: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man mechanic: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man astronaut: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: medium-dark skin tone, light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: medium-dark skin tone, medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: medium-dark skin tone, medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: medium-dark skin tone, dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man cook: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man mechanic: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man astronaut: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: dark skin tone, light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: dark skin tone, medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: dark skin tone, medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: dark skin tone, medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man cook",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man mechanic",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man astronaut",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman cook: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman singer: light skin tone",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "woman factory worker: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman mechanic: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman astronaut: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: light skin tone, medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: light skin tone, medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: light skin tone, medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: light skin tone, dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman cook: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman singer: medium-light skin tone",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "woman factory worker: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman mechanic: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman astronaut: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: medium-light skin tone, light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: medium-light skin tone, medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: medium-light skin tone, medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: medium-light skin tone, dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman cook: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman singer: medium skin tone",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "woman factory worker: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman mechanic: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman astronaut: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: medium skin tone, light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: medium skin tone, medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: medium skin tone, medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: medium skin tone, dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman cook: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman singer: medium-dark skin tone",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "woman factory worker: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman mechanic: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman astronaut: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: medium-dark skin tone, light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: medium-dark skin tone, medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: medium-dark skin tone, medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: medium-dark skin tone, dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman cook: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman singer: dark skin tone",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "woman factory worker: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman mechanic: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman astronaut: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: dark skin tone, light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: dark skin tone, medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: dark skin tone, medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: dark skin tone, medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman cook",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman singer",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "woman factory worker",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman mechanic",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman astronaut",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "alien monster",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "wedding",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "broken heart",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "revolving hearts",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "anger symbol",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "ZZZ",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "sweat droplets",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "hundred points",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "currency exchange",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "satellite antenna",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "outbox tray",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "inbox tray",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "postal horn",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "video camera",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "speaker medium volume",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "speaker high volume",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "link",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "BACK arrow",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "END arrow",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "ON! arrow",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "SOON arrow",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "TOP arrow",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "flashlight",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "dove",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "paintbrush",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "speaking head",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "right anger bubble",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "man bowing: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person bowing: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man bowing: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person bowing: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man bowing: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person bowing: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man bowing: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person bowing: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man bowing: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person bowing: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man bowing",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person bowing",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "raising hands: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "raising hands: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "raising hands: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "raising hands: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "raising hands: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "raising hands",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "station",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "shower",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "airplane departure",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "airplane arrival",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "satellite",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "heavy equals sign",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "call me hand: light skin tone",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "call me hand: medium-light skin tone",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "call me hand: medium skin tone",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "call me hand: medium-dark skin tone",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "call me hand: dark skin tone",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "call me hand",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "woman juggling: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man juggling: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person juggling: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman juggling: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man juggling: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person juggling: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman juggling: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man juggling: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person juggling: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman juggling: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man juggling: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person juggling: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman juggling: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man juggling: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person juggling: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman juggling",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man juggling",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person juggling",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "women wrestling",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "men wrestling",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "lacrosse",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "flying disc",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "chopsticks",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "scorpion",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "cook: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "mechanic: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "astronaut: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: light skin tone, medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: light skin tone, medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: light skin tone, medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: light skin tone, dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "cook: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "mechanic: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "astronaut: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: medium-light skin tone, light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: medium-light skin tone, medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: medium-light skin tone, medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: medium-light skin tone, dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "cook: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "mechanic: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "astronaut: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: medium skin tone, light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: medium skin tone, medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: medium skin tone, medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: medium skin tone, dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "cook: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "mechanic: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "astronaut: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: medium-dark skin tone, light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: medium-dark skin tone, medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: medium-dark skin tone, medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: medium-dark skin tone, dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "cook: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "mechanic: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "astronaut: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: dark skin tone, light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: dark skin tone, medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: dark skin tone, medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "people wrestling: dark skin tone, medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "cook",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "mechanic",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "astronaut",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "socks",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "ballet shoes",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "magic wand",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "maracas",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "treasure chest",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "mirror ball",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "coral",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "goose",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "fingerprint",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "beans",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "splatter",
+      "reason": "Invalid polygon"
+    },
+    {
+      "name": "bubbles",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "shaking face",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "double exclamation mark",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "exclamation question mark",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "trade mark",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "sun",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "snowman",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "hot springs",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "recycling symbol",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "cloud with lightning and rain",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "broken chain",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "chains",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman bouncing ball: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man bouncing ball: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person bouncing ball: light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman bouncing ball: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man bouncing ball: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person bouncing ball: medium-light skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman bouncing ball: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man bouncing ball: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person bouncing ball: medium skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman bouncing ball: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man bouncing ball: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person bouncing ball: medium-dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman bouncing ball: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man bouncing ball: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person bouncing ball: dark skin tone",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "woman bouncing ball",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "man bouncing ball",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "person bouncing ball",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "sparkles",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "red question mark",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "white question mark",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "white exclamation mark",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "red exclamation mark",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "heart exclamation",
+      "reason": "Disconnected major parts"
+    },
+    {
+      "name": "divide",
+      "reason": "Disconnected major parts"
+    }
+  ]
+}

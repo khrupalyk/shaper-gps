@@ -1,0 +1,306 @@
+[
+  {
+    "prompt": "dog",
+    "asset": "emoji:1f415",
+    "seconds_128": 0.02657258417457342,
+    "provenance": {
+      "method": "sourced_vector_retrieval",
+      "asset_id": "emoji:1f415",
+      "asset_name": "dog",
+      "source": {
+        "author": "Twitter, Inc. and other Twemoji contributors",
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://github.com/jdecked/twemoji/blob/b6b55fef1e8636b540a6d016a4729ca8cdf2e60b/assets/svg/1f415.svg",
+        "revision": "b6b55fef1e8636b540a6d016a4729ca8cdf2e60b",
+        "sha256": "632fc09dba15d0701ede125193205b9f0968ba54927166e851a20c6f431965e2"
+      },
+      "adaptation": {
+        "interior_details_removed": true,
+        "outline_extraction_grid": 288,
+        "gap_closing_kernel_pixels": 9,
+        "largest_component_fraction": 1.0
+      },
+      "catalog_sha256": "9b89327638433e0b3a3a4015bedf158a4c73cb96163d89904879cf93f61406ff",
+      "requested_description": "dog",
+      "interpreted_subject": "dog",
+      "requested_features": [],
+      "visual_prompt": null,
+      "correction": null,
+      "interpreter": null,
+      "interpretation_cache_hit": false,
+      "selector_version": "map-hybrid-v2",
+      "pose_catalog_sha256": "9bd819d18bc27d01139b398546be90ec93479bfd96ae78a5d3c7df3708c39885"
+    },
+    "median_16384_ms": 64.3477919511497
+  },
+  {
+    "prompt": "Ukraine",
+    "asset": "country:UKR",
+    "seconds_128": 0.01459941710345447,
+    "provenance": {
+      "method": "sourced_vector_retrieval",
+      "asset_id": "country:UKR",
+      "asset_name": "Ukraine",
+      "source": {
+        "author": "Natural Earth",
+        "license": "Public domain",
+        "license_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+        "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_0_countries_ukr.geojson",
+        "revision": "ca96624a56bd078437bca8184e78163e5039ad19",
+        "sha256": "28a1a17d7327cad576083d5122b867843f957468b1bb11168ded23fd5aea342e"
+      },
+      "adaptation": {
+        "largest_landmass_only": true,
+        "interior_details_removed": true,
+        "worldview": "Ukraine",
+        "projection": "+proj=eqc +lat_ts=48.374999 +lon_0=31.1461915 +datum=WGS84 +units=m"
+      },
+      "catalog_sha256": "9b89327638433e0b3a3a4015bedf158a4c73cb96163d89904879cf93f61406ff",
+      "requested_description": "Ukraine",
+      "interpreted_subject": "Ukraine",
+      "requested_features": [],
+      "visual_prompt": null,
+      "correction": null,
+      "interpreter": null,
+      "interpretation_cache_hit": false,
+      "selector_version": "map-hybrid-v2",
+      "pose_catalog_sha256": "9bd819d18bc27d01139b398546be90ec93479bfd96ae78a5d3c7df3708c39885"
+    },
+    "median_16384_ms": 66.72283401712775
+  },
+  {
+    "prompt": "umprella",
+    "asset": "emoji:2602",
+    "seconds_128": 0.3441698751412332,
+    "provenance": {
+      "method": "sourced_vector_retrieval",
+      "asset_id": "emoji:2602",
+      "asset_name": "umbrella",
+      "source": {
+        "author": "Twitter, Inc. and other Twemoji contributors",
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://github.com/jdecked/twemoji/blob/b6b55fef1e8636b540a6d016a4729ca8cdf2e60b/assets/svg/2602.svg",
+        "revision": "b6b55fef1e8636b540a6d016a4729ca8cdf2e60b",
+        "sha256": "ddf02be76a01886fbf17c77ffc58bdae52d6abf9c9481e6ad3207575507933e6"
+      },
+      "adaptation": {
+        "interior_details_removed": true,
+        "outline_extraction_grid": 288,
+        "gap_closing_kernel_pixels": 9,
+        "largest_component_fraction": 1.0
+      },
+      "catalog_sha256": "9b89327638433e0b3a3a4015bedf158a4c73cb96163d89904879cf93f61406ff",
+      "requested_description": "umprella",
+      "interpreted_subject": "umbrella",
+      "requested_features": [],
+      "visual_prompt": null,
+      "correction": "umbrella",
+      "interpreter": "shaper-qwen3",
+      "interpretation_cache_hit": false,
+      "selector_version": "map-hybrid-v2",
+      "pose_catalog_sha256": "9bd819d18bc27d01139b398546be90ec93479bfd96ae78a5d3c7df3708c39885"
+    },
+    "median_16384_ms": 85.52900003269315
+  },
+  {
+    "prompt": "pengius",
+    "asset": "emoji:1f427",
+    "seconds_128": 0.1294497090857476,
+    "provenance": {
+      "method": "sourced_vector_retrieval",
+      "asset_id": "emoji:1f427",
+      "asset_name": "penguin",
+      "source": {
+        "author": "Twitter, Inc. and other Twemoji contributors",
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://github.com/jdecked/twemoji/blob/b6b55fef1e8636b540a6d016a4729ca8cdf2e60b/assets/svg/1f427.svg",
+        "revision": "b6b55fef1e8636b540a6d016a4729ca8cdf2e60b",
+        "sha256": "68dc119e054a8660c1d0e7ee999b649be22309e050a7f68ba9458f36eb2db489"
+      },
+      "adaptation": {
+        "interior_details_removed": true,
+        "outline_extraction_grid": 288,
+        "gap_closing_kernel_pixels": 9,
+        "largest_component_fraction": 1.0
+      },
+      "catalog_sha256": "9b89327638433e0b3a3a4015bedf158a4c73cb96163d89904879cf93f61406ff",
+      "requested_description": "pengius",
+      "interpreted_subject": "penguin",
+      "requested_features": [],
+      "visual_prompt": null,
+      "correction": "penguin",
+      "interpreter": "shaper-qwen3",
+      "interpretation_cache_hit": false,
+      "selector_version": "map-hybrid-v2",
+      "pose_catalog_sha256": "9bd819d18bc27d01139b398546be90ec93479bfd96ae78a5d3c7df3708c39885"
+    },
+    "median_16384_ms": 58.281000005081296
+  },
+  {
+    "prompt": "a dog sitting with its tail curled upward",
+    "asset": "pose:seated-dog",
+    "seconds_128": 0.006042750086635351,
+    "provenance": {
+      "method": "sourced_vector_retrieval",
+      "asset_id": "pose:seated-dog",
+      "asset_name": "seated dog",
+      "source": {
+        "author": "Twitter, Inc. and other Twemoji contributors",
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://github.com/jdecked/twemoji/blob/b6b55fef1e8636b540a6d016a4729ca8cdf2e60b/assets/svg/1f415-200d-1f9ba.svg",
+        "revision": "b6b55fef1e8636b540a6d016a4729ca8cdf2e60b",
+        "sha256": "c9673d35ceed578f09e9060946190a5d12e79c5e641a3fe642d353507756717c"
+      },
+      "adaptation": {
+        "source_asset_id": "emoji:1f415-200d-1f9ba",
+        "outline_extraction_grid": 512,
+        "interior_details_removed": true,
+        "omitted_svg_layers_zero_based": [
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "description": "Leash and harness removed from the original seated service dog."
+      },
+      "catalog_sha256": "9b89327638433e0b3a3a4015bedf158a4c73cb96163d89904879cf93f61406ff",
+      "requested_description": "a dog sitting with its tail curled upward",
+      "interpreted_subject": "seated dog",
+      "requested_features": [
+        "sitting",
+        "upward-curled tail"
+      ],
+      "visual_prompt": null,
+      "correction": null,
+      "interpreter": null,
+      "interpretation_cache_hit": false,
+      "selector_version": "map-hybrid-v2",
+      "pose_catalog_sha256": "9bd819d18bc27d01139b398546be90ec93479bfd96ae78a5d3c7df3708c39885"
+    },
+    "median_16384_ms": 64.04349999502301
+  },
+  {
+    "prompt": "a seated dog with a curled up tail",
+    "asset": "pose:seated-dog",
+    "seconds_128": 0.0054622499737888575,
+    "provenance": {
+      "method": "sourced_vector_retrieval",
+      "asset_id": "pose:seated-dog",
+      "asset_name": "seated dog",
+      "source": {
+        "author": "Twitter, Inc. and other Twemoji contributors",
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://github.com/jdecked/twemoji/blob/b6b55fef1e8636b540a6d016a4729ca8cdf2e60b/assets/svg/1f415-200d-1f9ba.svg",
+        "revision": "b6b55fef1e8636b540a6d016a4729ca8cdf2e60b",
+        "sha256": "c9673d35ceed578f09e9060946190a5d12e79c5e641a3fe642d353507756717c"
+      },
+      "adaptation": {
+        "source_asset_id": "emoji:1f415-200d-1f9ba",
+        "outline_extraction_grid": 512,
+        "interior_details_removed": true,
+        "omitted_svg_layers_zero_based": [
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "description": "Leash and harness removed from the original seated service dog."
+      },
+      "catalog_sha256": "9b89327638433e0b3a3a4015bedf158a4c73cb96163d89904879cf93f61406ff",
+      "requested_description": "a seated dog with a curled up tail",
+      "interpreted_subject": "seated dog",
+      "requested_features": [
+        "sitting",
+        "upward-curled tail"
+      ],
+      "visual_prompt": null,
+      "correction": null,
+      "interpreter": null,
+      "interpretation_cache_hit": false,
+      "selector_version": "map-hybrid-v2",
+      "pose_catalog_sha256": "9bd819d18bc27d01139b398546be90ec93479bfd96ae78a5d3c7df3708c39885"
+    },
+    "median_16384_ms": 58.47983295097947
+  },
+  {
+    "prompt": "a bat with outstretched wings",
+    "asset": "emoji:1f987",
+    "seconds_128": 0.005082334158942103,
+    "provenance": {
+      "method": "sourced_vector_retrieval",
+      "asset_id": "emoji:1f987",
+      "asset_name": "bat",
+      "source": {
+        "author": "Twitter, Inc. and other Twemoji contributors",
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://github.com/jdecked/twemoji/blob/b6b55fef1e8636b540a6d016a4729ca8cdf2e60b/assets/svg/1f987.svg",
+        "revision": "b6b55fef1e8636b540a6d016a4729ca8cdf2e60b",
+        "sha256": "15e1e1bac9988be3960759f24289e3a5bfb04ad0a42a88f1ab10680df1bfa61c"
+      },
+      "adaptation": {
+        "interior_details_removed": true,
+        "outline_extraction_grid": 288,
+        "gap_closing_kernel_pixels": 9,
+        "largest_component_fraction": 1.0
+      },
+      "catalog_sha256": "9b89327638433e0b3a3a4015bedf158a4c73cb96163d89904879cf93f61406ff",
+      "requested_description": "a bat with outstretched wings",
+      "interpreted_subject": "bat",
+      "requested_features": [
+        "spread wings"
+      ],
+      "visual_prompt": null,
+      "correction": null,
+      "interpreter": null,
+      "interpretation_cache_hit": false,
+      "selector_version": "map-hybrid-v2",
+      "pose_catalog_sha256": "9bd819d18bc27d01139b398546be90ec93479bfd96ae78a5d3c7df3708c39885"
+    },
+    "median_16384_ms": 68.76149983145297
+  },
+  {
+    "prompt": "a camel with two humps",
+    "asset": "emoji:1f42b",
+    "seconds_128": 0.005199500126764178,
+    "provenance": {
+      "method": "sourced_vector_retrieval",
+      "asset_id": "emoji:1f42b",
+      "asset_name": "two-hump camel",
+      "source": {
+        "author": "Twitter, Inc. and other Twemoji contributors",
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://github.com/jdecked/twemoji/blob/b6b55fef1e8636b540a6d016a4729ca8cdf2e60b/assets/svg/1f42b.svg",
+        "revision": "b6b55fef1e8636b540a6d016a4729ca8cdf2e60b",
+        "sha256": "14051dd6da81e773db75f60f9d548a3d950b7f2098f081c72cc44ed575d9c5ca"
+      },
+      "adaptation": {
+        "interior_details_removed": true,
+        "outline_extraction_grid": 288,
+        "gap_closing_kernel_pixels": 9,
+        "largest_component_fraction": 1.0
+      },
+      "catalog_sha256": "9b89327638433e0b3a3a4015bedf158a4c73cb96163d89904879cf93f61406ff",
+      "requested_description": "a camel with two humps",
+      "interpreted_subject": "two-hump camel",
+      "requested_features": [
+        "two humps"
+      ],
+      "visual_prompt": null,
+      "correction": null,
+      "interpreter": null,
+      "interpretation_cache_hit": false,
+      "selector_version": "map-hybrid-v2",
+      "pose_catalog_sha256": "9bd819d18bc27d01139b398546be90ec93479bfd96ae78a5d3c7df3708c39885"
+    },
+    "median_16384_ms": 64.34541591443121
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "purpose": "Token counting only; native sd.cpp still performs text encoding.",
+  "source_revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+  "sources": [
+    {
+      "path": "assets/sources/clip-tokenizer/merges.txt",
+      "size": 524619,
+      "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a"
+    },
+    {
+      "path": "assets/sources/clip-tokenizer/vocab.json",
+      "size": 1059962,
+      "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349"
+    },
+    {
+      "path": "assets/sources/clip-tokenizer/tokenizer_config.json",
+      "size": 855,
+      "sha256": "516314ccab66918d7cb647480ac27abd3520d14e1e5825aac99f50c851c16071"
+    },
+    {
+      "path": "assets/sources/clip-tokenizer/special_tokens_map.json",
+      "size": 574,
+      "sha256": "c2d0fb8b86ad86b1f46134d4a5f93fd1e688c932a78efc8d149087c33a53ad06"
+    }
+  ],
+  "files": [
+    {
+      "path": "models/sd-turbo-native-tokenizer/tokenizer.json",
+      "size": 1681683,
+      "sha256": "7f689a892b63601b1162a235c5c002202783c997af79d9580345f15c4d581aaa"
+    }
+  ],
+  "maximum_tokens_including_special": 77,
+  "parity_cases": 68,
+  "all_token_ids_match": true,
+  "runtime_versions": {
+    "tokenizers": "0.23.3"
+  },
+  "preparation_versions": {
+    "transformers": "5.22.1"
+  }
+}

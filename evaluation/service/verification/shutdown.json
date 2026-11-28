@@ -1,0 +1,11 @@
+{
+  "supervisor_pid": 95430,
+  "owned_child_pids": [
+    95431,
+    95432,
+    95436
+  ],
+  "all_children_exited": true,
+  "all_service_ports_released": true,
+  "existing_map_stopped_for_full_restart": true
+}

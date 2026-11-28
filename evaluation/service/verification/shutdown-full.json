@@ -1,0 +1,12 @@
+{
+  "owned_child_pids": [
+    96133,
+    96134,
+    96143,
+    96145
+  ],
+  "all_children_exited": true,
+  "restart_with_installed_command_succeeded": true,
+  "browser_fixture_stopped": true,
+  "note": "Immediate plain bind encountered TCP TIME_WAIT; the launcher uses SO_REUSEADDR and restarted successfully."
+}

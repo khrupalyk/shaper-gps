@@ -1,0 +1,22 @@
+{
+  "sample_seconds": 0.2,
+  "sampled_rss_sum_bytes": 2872459264,
+  "peak_sample_rss_by_role": {
+    "image API": 424165376,
+    "selector": 237158400,
+    "map": 81084416,
+    "interpreter": 199278592,
+    "supervisor": 27394048,
+    "image runtime": 1903378432
+  },
+  "pids": {
+    "image API": 90821,
+    "selector": 90824,
+    "map": 86369,
+    "interpreter": 90820,
+    "supervisor": 90816
+  },
+  "image_runtime_pids": [
+    90973
+  ]
+}

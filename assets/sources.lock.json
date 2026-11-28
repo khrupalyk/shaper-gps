@@ -1,0 +1,32 @@
+{
+  "sources": [
+    {
+      "path": "assets/sources/game-icons.zip",
+      "url": "https://codeload.github.com/game-icons/icons/zip/82d948812bfe3f269ef8f731dcdb07b08160edc4",
+      "revision": "82d948812bfe3f269ef8f731dcdb07b08160edc4",
+      "bytes": 4539992,
+      "sha256": "2b6f10a39898bd4dcb6b5590453821f7d88c5fff4f149de237b7ee183d579f01"
+    },
+    {
+      "path": "assets/sources/twemoji.zip",
+      "url": "https://codeload.github.com/jdecked/twemoji/zip/b6b55fef1e8636b540a6d016a4729ca8cdf2e60b",
+      "revision": "b6b55fef1e8636b540a6d016a4729ca8cdf2e60b",
+      "bytes": 10682087,
+      "sha256": "d91bdab1e9ac66f2935425e539f5ac1cd83a491fa27b2021c77630a0ba8e09ff"
+    },
+    {
+      "path": "assets/sources/emoji-test.txt",
+      "url": "https://unicode.org/Public/17.0.0/emoji/emoji-test.txt",
+      "revision": "17.0.0",
+      "bytes": 669326,
+      "sha256": "1d8a944f88d7952f7ef7c5167fef3c67995bcae24543949710231b03a201acda"
+    },
+    {
+      "path": "evaluation/sources/countries/natural-earth-ukr-worldview.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_0_countries_ukr.geojson",
+      "revision": "ca96624a56bd078437bca8184e78163e5039ad19",
+      "bytes": 13223297,
+      "sha256": "28a1a17d7327cad576083d5122b867843f957468b1bb11168ded23fd5aea342e"
+    }
+  ]
+}

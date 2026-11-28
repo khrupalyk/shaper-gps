@@ -1,0 +1,40 @@
+[
+  {
+    "prompt": "a boot with a high heel",
+    "seconds": 0.014167958870530128,
+    "matches_recorded_coordinates": true,
+    "provenance": {
+      "model": "dreamshaper8-lcm-studio-cutout-v2",
+      "model_sha256": "a4f3e1526c5dc4fcbe342f5c410d83ae202c7a415fcefcbb92e0f93fcd0a87c3",
+      "base_repository": "Lykon/dreamshaper-8-lcm",
+      "base_revision": "4645d8bc6a8e6b106d21606d63e8460cdad4f1a6",
+      "runtime_revision": "f5df5f8b84f139f1e80496902da90798a0d92896",
+      "cpu_threads": 4,
+      "gpu": false,
+      "total_package_bytes": 2144964638,
+      "segmenter": "U2NETP",
+      "segmenter_sha256": "309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8",
+      "method": "generated_image_outer_contour",
+      "qualified": false,
+      "recognition_verified": false,
+      "attributes_verified": false,
+      "seed": 42,
+      "cache_hit": true,
+      "image_attempts": 0,
+      "largest_component_fraction": 1.0,
+      "geometry_version": "sdxs-full-contour-v1",
+      "notice": "Experimental image generation followed by outer-contour tracing. Quality targets are not met.",
+      "requested_description": "a boot with a high heel",
+      "interpreted_subject": "boot",
+      "requested_features": [
+        "high heel"
+      ],
+      "visual_prompt": "boot with a high heel, whole subject in view",
+      "correction": null,
+      "interpreter": "shaper-qwen3",
+      "interpretation_cache_hit": true,
+      "selector_version": "map-hybrid-v2",
+      "pose_catalog_sha256": "9bd819d18bc27d01139b398546be90ec93479bfd96ae78a5d3c7df3708c39885"
+    }
+  }
+]
