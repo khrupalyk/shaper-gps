@@ -79,7 +79,27 @@ external silhouette is represented, without holes or interior detail. Sampling
 retains important corners, so spacing is not strictly uniform. These are figure
 coordinates; the map handles geographic projection, scale, rotation, and routing.
 
-## Run the hybrid service
+## Run with Docker
+
+With Make and Docker Compose available and Docker running, run this from the
+project root:
+
+```sh
+make run
+```
+
+The first run builds the Linux CPU images and prepares about 2.8 GB of model
+files in `models/`. Later runs verify and reuse those files. Once the map and
+models are healthy, open **http://127.0.0.1:8002**.
+
+Set `ORS_API_KEY` in `.env` or the shell to enable openrouteservice routing and
+location search. With an empty key, figure generation runs on an isolated network.
+Browser basemap tiles require internet access separately.
+
+Stop the app with `docker compose down`. The model files and persistent cache
+are kept across restarts. See the [CPU deployment guide](deploy/README.md).
+
+## Run the hybrid service locally
 
 The [supervisor](shaper/service.py) starts and checks these local processes,
 then shuts down its children when stopped:
@@ -102,10 +122,9 @@ uv pip install --python .venv/bin/python -e '.[test]'
 .venv/bin/python scripts/install_runtime.py --verify-only
 ```
 
-The prepared checkout already contains the five serving assets and CPU runtimes.
-For a fresh setup, install `.[prepare]` and run the model downloader and runtime
-installer without `--verify-only`. Preparation uses explicit downloads and may
-build the pinned native image runtime; inference never downloads files.
+For a fresh native setup, install `.[prepare]` and run the model downloader and
+runtime installer without `--verify-only`. Preparation uses explicit downloads
+and may build the pinned native image runtime. Inference uses the prepared files.
 
 Start the whole application:
 
@@ -126,30 +145,6 @@ The response contains `{"points": [[x, y], ...], "provenance": {...}}`.
 `dog` selects a standing outline; the seated-dog description selects the reviewed
 seated pose. A description without a complete catalogue match uses the models.
 See [map configuration and exports](map_ui/README.md).
-
-For Linux CPU packaging, use the default Compose configuration:
-
-```sh
-docker compose build
-docker compose up -d --no-build
-```
-
-This runs the cooperating services in one container with four CPUs and a hard
-**3,000,000,000-byte memory limit**, read-only model mounts, and persistent caches.
-Only port 8002 is published, on loopback. The model and tokenizer files total
-2,784,411,326 bytes; catalogue, runtimes, dependencies, and cache are additional.
-The supervisor lets Qwen release idle model memory and releases the native image
-worker before foreground inference to reduce memory overlap.
-
-Figure generation runs locally without outbound network access. Browser basemap
-tiles and openrouteservice routing/search require network access; street routing
-and search also require `ORS_API_KEY`. The hybrid Compose network is internal,
-so enabling those server-side features requires an outbound network configuration.
-Compose configuration was validated; the Linux image and its memory limit have
-not been exercised on this host. Local CPU measurements and quality limits are
-in the [comparison](evaluation/service/README.md); model files,
-checksums, and deployment requirements are in the
-[CPU deployment guide](deploy/README.md).
 
 ## Configuration and maintenance
 

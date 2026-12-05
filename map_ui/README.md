@@ -114,14 +114,14 @@ retry loop. Run **one worker** so deduplication and provider throttling are shar
 ## Compose
 
 ```sh
-docker compose up --build -d
+make run
 ```
 
-The single CPU container includes the map and cooperating models. Only port 8002
-is published, bound to localhost; caches use a persistent volume and assets are
-read-only mounts. The default internal network supports offline figure generation.
-ORS routing/search need outbound networking and `ORS_API_KEY`; browser basemap
-tiles load separately. See the [deployment guide](../deploy/README.md).
+Run from the project root and open **http://127.0.0.1:8002** after startup. The
+command prepares the model files and starts the CPU stack in Docker. Set
+`ORS_API_KEY` in `.env` or the shell for routing and location search. Browser
+basemap tiles load separately. Stop with `docker compose down`. See the
+[deployment guide](../deploy/README.md).
 
 Maps and routing require internet. Leaflet 1.9.4 JS/CSS/license are vendored locally;
 standard OSM tiles have no key requirement for modest interactive use, but are

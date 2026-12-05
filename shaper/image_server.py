@@ -1,6 +1,7 @@
 """Serve a pinned four-step image experiment on loopback using the shared contour pipeline."""
 import argparse
 import base64
+import errno
 import io
 import json
 import os
@@ -85,9 +86,15 @@ class StudioRenderer(NativeWorker):
             raise
 
     def _start_worker(self):
+        # Check for a listener without binding over the last worker's closing connections.
         with socket.socket() as probe:
-            probe.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
-            probe.bind(('127.0.0.1', self.port))
+            probe.settimeout(1)
+            try:
+                probe.connect(('127.0.0.1', self.port))
+            except ConnectionRefusedError:
+                pass
+            else:
+                raise OSError(errno.EADDRINUSE, f'Native image worker port {self.port} is already in use')
         try:
             self.process = subprocess.Popen(self.command, stdout=self.log, stderr=subprocess.STDOUT,
                 env={**os.environ, 'VECLIB_MAXIMUM_THREADS': '4', 'OMP_NUM_THREADS': '4'})

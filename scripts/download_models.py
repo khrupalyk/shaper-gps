@@ -1,6 +1,7 @@
 """Explicit, checksum-verified preparation of the five serving assets."""
 import argparse
 import hashlib
+from http.client import IncompleteRead
 import json
 from pathlib import Path
 import sys
@@ -24,12 +25,35 @@ def download(url, destination, checksum, size=None):
         return
     temporary = destination.with_suffix(destination.suffix+'.part')
     try:
-        request = urllib.request.Request(url, headers={'User-Agent':'shaper/0.2'})
-        with urllib.request.urlopen(request, timeout=120) as source, temporary.open('wb') as output:
-            while chunk := source.read(4*1024*1024):
-                output.write(chunk)
-        if size is not None and temporary.stat().st_size != size:
-            raise ValueError('Unexpected size for '+destination.name)
+        temporary.unlink(missing_ok=True)
+        offset = 0
+        for attempt in range(4):
+            headers = {'User-Agent': 'shaper/0.2'}
+            if offset:
+                headers['Range'] = f'bytes={offset}-'
+            request = urllib.request.Request(url, headers=headers)
+            try:
+                with urllib.request.urlopen(request, timeout=120) as source:
+                    partial = source.status == 206
+                    if partial and not source.headers.get('Content-Range', '').startswith(f'bytes {offset}-'):
+                        raise ValueError('Unexpected download range for '+destination.name)
+                    with temporary.open('ab' if offset and partial else 'wb') as output:
+                        while chunk := source.read(4*1024*1024):
+                            output.write(chunk)
+            except (ConnectionError, TimeoutError, IncompleteRead, urllib.error.URLError) as exc:
+                if isinstance(exc, urllib.error.HTTPError) and exc.code < 500 and exc.code not in (408, 429):
+                    raise
+                if attempt == 3:
+                    raise ValueError(f'Download failed for {destination.name}: {exc}') from exc
+            else:
+                received = temporary.stat().st_size
+                if size is None or received == size:
+                    break
+                if received > size or attempt == 3:
+                    raise ValueError(f'Unexpected size for {destination.name}: got {received}, expected {size}')
+            if size is not None and temporary.is_file():
+                offset = temporary.stat().st_size
+            print(f'Retrying {destination.name} at byte {offset}', flush=True)
         if sha256(temporary) != checksum:
             raise ValueError('SHA-256 mismatch for '+destination.name)
         temporary.replace(destination)

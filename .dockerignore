@@ -1,5 +1,7 @@
 **
 !requirements.lock
+!scripts/
+!scripts/download_models.py
 !shaper/
 !shaper/**
 !route_planner/
